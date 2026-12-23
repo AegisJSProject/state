@@ -90,7 +90,7 @@
     "@shgysk8zer0/eslint-config": "^1.1.0",
     "eslint": "^10.5.0",
     "http-server": "^14.1.1",
-    "rollup": "^4.62.0"
+    "rollup": "^5.1.0"
   },
   "allowScripts": {
     "fsevents@2.3.3": true
